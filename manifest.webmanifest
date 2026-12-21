@@ -1,0 +1,28 @@
+{
+ "name": "High-speed line, Porto to the Airport",
+ "short_name": "Porto rail",
+ "description": "Map of the proposed high-speed line and metro and rail ideas for Porto",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1c2126",
+ "theme_color": "#1c2126",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

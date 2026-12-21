@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c2126">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <title>High-speed line, Porto to the Airport</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
@@ -240,4 +246,5 @@ for(const c of D.cross.filter(c=>c.d<=end)){const li=document.createElement("li"
  b.innerHTML=`<b>${kmf(c.d)}</b><span>${c.k=="metro"?c.n.split(", ").map(l=>`<span class="ln" style="background:${MC[l]}">${l}</span>`).join("")+"metro":c.n}</span><i>${{tunnel:"in tunnel",viaduct:"on viaduct",surface:"at surface"}[c.s]}</i>`;
  b.onclick=()=>{map.setView(at(c.d),16);show(c.d)};li.append(b);$("#cross").append(li)}
 $("#rd").textContent=D.railDate;
+if("serviceWorker"in navigator&&location.protocol.startsWith("http"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>0));
 </script></body></html>
